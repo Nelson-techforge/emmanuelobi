@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Initialized | Emmanuel Obi</title>
+    <style>
+        :root {
+            --bg-main: #1A1818;
+            --bg-card: #252222;
+            --text-light: #F4F1EA;
+            --text-muted: #BDB9B1;
+            --accent-yellow: #FFC107;
+            --accent-terracotta: #D34E36;
+        }
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-light);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .success-box {
+            background-color: var(--bg-card);
+            border: 1px solid rgba(255, 193, 7, 0.15);
+            padding: 50px 40px;
+            border-radius: 20px;
+            max-width: 500px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .icon {
+            font-size: 50px;
+            color: var(--accent-yellow);
+            margin-bottom: 20px;
+        }
+        h1 { margin: 0 0 10px 0; font-size: 28px; }
+        p { color: var(--text-muted); font-size: 16px; margin-bottom: 30px; line-height: 1.6; }
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: transparent;
+            color: #FFFFFF;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.25s ease;
+        }
+        .back-btn:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="success-box">
+        <div class="icon">✓</div>
+        <h1>Audit Request Logged</h1>
+        <p>Your pipeline optimization request has been safely cataloged inside the database system. Emmanuel will review your tech stack variables and reach out within 24 business hours.</p>
+        <a href="index.html" class="back-btn">Return to Portfolio Home</a>
+    </div>
+</body>
+</html>
